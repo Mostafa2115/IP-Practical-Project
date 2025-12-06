@@ -1,0 +1,175 @@
+ * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Roboto', sans-serif;
+        }
+
+        body {
+            background-color: #f9f9f9;
+            color: #333;
+        }
+
+        /* Header */
+        header {
+            background-color: #fff;
+            padding: 20px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        header a {
+            text-decoration: none;
+            color: #333;
+            margin-left: 20px;
+        }
+
+        /* Breadcrumb / Page Title */
+        .page-title {
+            background-image: url('https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=1470&q=80');
+            background-size: cover;
+            background-position: center;
+            padding: 60px 50px;
+            text-align: center;
+            color: #fff;
+        }
+
+        .ch{
+            color: black;
+        }
+
+        .page-title h1 {
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        .page-title p {
+            font-size: 16px;
+            color: #eee;
+        }
+
+        /* Main content */
+        .checkout-container {
+            display: flex;
+            justify-content: space-between;
+            padding: 50px;
+            gap: 30px;
+        }
+
+        /* Billing form */
+        .billing-details {
+            flex: 2;
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .billing-details h2 {
+            margin-bottom: 20px;
+            font-size: 24px;
+        }
+
+        .billing-details label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: 500;
+        }
+
+        .billing-details input,
+        .billing-details select,
+        .billing-details textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+
+        .billing-details textarea {
+            resize: vertical;
+        }
+
+        /* Order Summary */
+        .order-summary {
+            flex: 1;
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            height: fit-content;
+        }
+
+        .order-summary h2 {
+            margin-bottom: 20px;
+            font-size: 24px;
+        }
+
+        .order-summary .product {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 10px;
+        }
+
+        .order-summary .subtotal,
+        .order-summary .total {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 10px;
+            font-weight: 700;
+        }
+
+        .order-summary .payment-methods {
+            margin-top: 20px;
+        }
+
+        .order-summary label {
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        .order-summary button {
+            margin-top: 20px;
+            width: 100%;
+            padding: 12px;
+            background-color: #fbb034;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+            color: #fff;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #fff;
+            padding: 40px 50px;
+            margin-top: 50px;
+            box-shadow: 0 -2px 5px rgba(0,0,0,0.1);
+        }
+
+        footer .footer-top {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 30px;
+        }
+
+        footer .footer-bottom {
+            display: flex;
+            justify-content: space-between;
+            font-size: 14px;
+            color: #888;
+        }
+
+        .icon-text {
+            display: flex;
+            align-items: center;
+            margin-right: 20px;
+        }
+
+        .icon-text img {
+            margin-right: 10px;
+        }

@@ -1,0 +1,193 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 80px;
+}
+
+.nav-links a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #000;
+    font-weight: 500;
+}
+
+.hero {
+    background: url("https://i.imgur.com/6VZt8QG.jpg") center/cover;
+    padding: 70px 0;
+    text-align: center;
+    color: #333;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+
+.cart-section {
+    padding: 50px 80px;
+    display: flex;
+    gap: 40px;
+}
+
+.cart-table {
+    flex: 3;
+    background: #fff;
+}
+
+.table-head {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    background: #f9f1e7;
+    padding: 15px;
+    font-weight: 600;
+}
+
+.cart-row {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    padding: 20px 15px;
+    border-bottom: 1px solid #ddd;
+}
+
+.product-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.product-info img {
+    width: 80px;
+    border-radius: 10px;
+}
+
+.qty input {
+    width: 45px;
+    padding: 5px;
+}
+
+.cart-totals {
+    flex: 1;
+    padding: 30px;
+    background: #f9f1e7;
+    border-radius: 10px;
+}
+
+.cart-totals h2 {
+    margin-bottom: 20px;
+}
+
+.totals-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+}
+
+.total span:last-child {
+    color: #c1853b;
+    font-weight: bold;
+}
+
+.checkout-btn {
+    margin-top: 20px;
+    width: 100%;
+    padding: 12px 0;
+    border: 1px solid #000;
+    background: none;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 8px;
+}
+
+.features {
+    background: #f9f1e7;
+    display: flex;
+    justify-content: space-around;
+    padding: 40px;
+    margin-top: 60px;
+}
+
+.feature {
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.footer {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 2fr;
+    padding: 50px 80px;
+    background: #fff;
+}
+
+.footer h3,
+.footer h4 {
+    margin-bottom: 15px;
+}
+
+.footer a {
+    display: block;
+    margin-bottom: 10px;
+    text-decoration: none;
+    color: #444;
+}
+
+.newsletter-box {
+    display: flex;
+}
+
+.newsletter input {
+    padding: 8px;
+    width: 180px;
+    border: 1px solid #ccc;
+}
+
+.newsletter button {
+    padding: 8px 12px;
+    border: none;
+    background: #000;
+    color: #fff;
+}
+
+.copyright {
+    padding: 15px;
+    text-align: center;
+    background: #fff;
+    color: #666;
+}
+
+@media (max-width: 900px) {
+    .cart-section {
+        flex-direction: column;
+    }
+    .features {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+    .footer {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+    }
+}
+
+@media (max-width: 600px) {
+    .navbar {
+        padding: 20px;
+        flex-direction: column;
+        gap: 10px;
+    }
+    .cart-section {
+        padding: 20px;
+    }
+    .footer {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+}

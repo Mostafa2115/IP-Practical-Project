@@ -1,0 +1,303 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f5f5f5;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 32px;
+    background-color: white;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.05);
+}
+
+
+
+.logo {
+    font-size: 32px;
+    font-weight: bold;
+    color: #000;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-icon {
+    font-size: 32px;
+    color: #B88E2F;
+}
+
+.navbar a  {
+    font-size: 23px;
+    text-decoration: none;
+    color: #000;
+    font-weight: 500;
+    transition: 0.3s;
+    margin: 0 15px;
+}
+
+.navbar a:hover {
+    color: #B88E2F;
+}
+
+.items a {
+    text-decoration: none;
+    color: #000;
+    transition: 0.3s;
+    margin: 0 10px;
+    font-size: 20px;
+}
+
+.items a:hover {
+    color: #B88E2F;
+}
+
+
+.blog-hero {
+    height: 300px;
+    background: #ddd; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+}
+
+.blog-hero h1 {
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+
+.container {
+    display: flex;
+    gap: 40px;
+    width: 90%;
+    margin: 40px auto;
+}
+
+
+.blog-posts {
+    width: 70%;
+}
+
+.post {
+    background: white;
+    padding: 20px;
+    margin-bottom: 40px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+}
+
+.post-image {
+    width: 100%;
+    height: auto;
+    background: #ccc; 
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.post h2 {
+    margin-bottom: 10px;
+    font-size: 24px;
+}
+
+.post-info {
+    font-size: 14px;
+    margin-bottom: 15px;
+    color: #777;
+}
+
+.post p {
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+.read-more {
+    color: #000;
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+
+.sidebar {
+    width: 30%;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-bottom: 30px;
+}
+
+.categories, .recent-posts {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    margin-bottom: 30px;
+}
+
+.categories h3, .recent-posts h3 {
+    margin-bottom: 15px;
+}
+
+.categories ul li, .recent-posts ul li {
+    margin-bottom: 10px;
+    color: #444;
+}
+
+.recent-posts ul {
+    list-style: none;
+    padding: 0;
+}
+
+.recent-posts li {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    font-size: 15px;
+}
+
+.recent-posts li img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-right: 10px;
+}
+
+
+.categories ul {
+    list-style: none;      /* يشيل النقط */
+    padding-left: 0;
+    margin: 0;
+}
+
+.categories li {
+    display: flex;
+    justify-content: space-between;  /* يخلي الكلمة يمين والرقم شمال */
+    padding: 6px 0;
+    font-size: 16px;
+    color: #333;
+}
+
+.cat-name {
+    font-weight: 500;
+}
+
+.cat-count {
+    color: #555;
+}
+
+
+.footer {
+    background: #FFFFFF;
+    padding: 60px 32px 30px;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1.5fr;
+    gap: 60px;
+    margin-bottom: 40px;
+}
+
+.footer-brand {
+    display: flex;
+    flex-direction: column;
+}
+
+.footer-logo {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #000;
+}
+
+.footer-address {
+    font-size: 16px;
+    color: #9F9F9F;
+    line-height: 1.6;
+}
+
+.footer-section h5 {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    color: #000;
+}
+
+.footer-section ul {
+    list-style: none;
+}
+
+.footer-section ul li {
+    margin-bottom: 15px;
+}
+
+.footer-section ul li a {
+    color: #9F9F9F;
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+.footer-section ul li a:hover {
+    color: #B88E2F;
+}
+
+.newsletter-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.newsletter-form input {
+    padding: 12px;
+    border: 1px solid #9F9F9F;
+    font-size: 16px;
+    width: 100%;
+}
+
+.newsletter-form input::placeholder {
+    color: #9F9F9F;
+}
+
+.subscribe-btn {
+    padding: 12px 30px;
+    background: #000;
+    color: white;
+    border: none;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s;
+    width: fit-content;
+}
+
+.subscribe-btn:hover {
+    background: #B88E2F;
+}
+
+.footer-bottom {
+    border-top: 1px solid #E5E5E5;
+    padding-top: 30px;
+    text-align: center;
+}
+
+.footer-bottom p {
+    font-size: 16px;
+    color: #9F9F9F;
+}

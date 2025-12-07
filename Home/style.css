@@ -304,7 +304,6 @@
     color: #B88E2F;
 }
 
-/* زر Show More */
 .show-more-container {
     text-align: center;
     margin-top: 50px;
@@ -325,20 +324,7 @@
     color: white;
 }
 
-@media (max-width: 991px) {
-    .products-grid {
-        grid-template-columns: repeat(2, 1fr); 
-    }
-}
 
-@media (max-width: 768px) {
-    .range-container {
-        flex-direction: column;
-    }
-    .products-grid {
-        grid-template-columns: 1fr; 
-    }
-}
 
 
 .inspiration-section {
@@ -524,29 +510,7 @@
 }
 
 
-@media (max-width: 991px) {
-    .inspiration-section {
-        flex-direction: column;
-        padding: 40px 5%;
-    }
-    .insp-wrapper {
-        flex-direction: column;
-        gap: 30px;
-    }
-    .insp-text {
-        width: 100%;
-        text-align: center;
-        padding: 0;
-    }
-    .insp-slider {
-        width: 100%;
-        overflow-x: auto; 
-    }
-    .slider-indicators {
-        left: 50%;
-        transform: translateX(-50%);
-    }
-}
+
 
 .footer {
     background: #FFFFFF;

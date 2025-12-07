@@ -9,7 +9,7 @@ body {
   background-color: #fff;
 }
 
-/* Header Styles */
+
 .header {
   display: flex;
   justify-content: space-between;
@@ -69,7 +69,6 @@ body {
   color: #B88E2F;
 }
 
-/* Hero Banner Section */
 .hero-banner {
   background-image: url('https://images.unsplash.com/photo-1586023492125-27b2c045efd7?q=80&w=2158&auto=format&fit=crop');
   background-size: cover;
@@ -365,46 +364,3 @@ body {
   font-size: 16px;
   color: #9F9F9F;
 }
-
-/* Responsive Design */
-@media (max-width: 1200px) {
-  .products-grid {
-    grid-template-columns: repeat(3, 1fr);
-  }
-}
-
-@media (max-width: 991px) {
-  .products-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-  
-  .footer-container {
-    grid-template-columns: repeat(2, 1fr);
-  }
-}
-
-@media (max-width: 768px) {
-  .header {
-    flex-direction: column;
-    gap: 20px;
-    padding: 20px;
-  }
-  
-  .navbar {
-    flex-wrap: wrap;
-    justify-content: center;
-  }
-  
-  .hero-content h1 {
-    font-size: 36px;
-  }
-  
-  .products-grid {
-    grid-template-columns: 1fr;
-  }
-  
-  .footer-container {
-    grid-template-columns: 1fr;
-  }
-}
-

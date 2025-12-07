@@ -69,73 +69,103 @@
 }
 
 .footer {
-  background: #ffffff;
-  padding: 50px 0;
-  border-top: 1px solid #ddd;
+    background: #FFFFFF;
+    padding: 60px 32px 30px;
 }
 
 .footer-container {
-  max-width: 1200px;
-  margin: auto;
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1.5fr;
+    gap: 60px;
+    margin-bottom: 40px;
 }
 
-.footer-section h2,
-.footer-section h3 {
-  margin-bottom: 15px;
-  font-weight: bold;
+.footer-brand {
+    display: flex;
+    flex-direction: column;
 }
 
-.footer-section p {
-  line-height: 1.7;
-  color: #666;
+.footer-logo {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #000;
+}
+
+.footer-address {
+    font-size: 16px;
+    color: #9F9F9F;
+    line-height: 1.6;
+}
+
+.footer-section h5 {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    color: #000;
 }
 
 .footer-section ul {
-  list-style: none;
-  padding: 0;
+    list-style: none;
 }
 
 .footer-section ul li {
-  margin: 8px 0;
+    margin-bottom: 15px;
 }
 
 .footer-section ul li a {
-  text-decoration: none;
-  color: #333;
-  transition: 0.3s;
+    color: #9F9F9F;
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.3s;
 }
 
 .footer-section ul li a:hover {
-  color: #000;
+    color: #B88E2F;
 }
 
-.newsletter {
-  display: flex;
-  gap: 10px;
+.newsletter-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
 }
 
-.newsletter input {
-  border: none;
-  border-bottom: 1px solid #999;
-  padding: 8px;
-  width: 180px;
+.newsletter-form input {
+    padding: 12px;
+    border: 1px solid #9F9F9F;
+    font-size: 16px;
+    width: 100%;
 }
 
-.newsletter button {
-  border: none;
-  background: transparent;
-  font-weight: bold;
-  cursor: pointer;
+.newsletter-form input::placeholder {
+    color: #9F9F9F;
+}
+
+.subscribe-btn {
+    padding: 12px 30px;
+    background: #000;
+    color: white;
+    border: none;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s;
+    width: fit-content;
+}
+
+.subscribe-btn:hover {
+    background: #B88E2F;
 }
 
 .footer-bottom {
-  text-align: left;
-  margin-top: 40px;
-  padding-top: 20px;
-  border-top: 1px solid #ddd;
-  color: #666;
-  font-size: 14px;
+    border-top: 1px solid #E5E5E5;
+    padding-top: 30px;
+    text-align: center;
+}
+
+.footer-bottom p {
+    font-size: 16px;
+    color: #9F9F9F;
 }

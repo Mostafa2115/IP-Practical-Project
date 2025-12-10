@@ -132,9 +132,6 @@ body {
     border: 2px solid #B88E2F;
 }
 
-.main-image {
-    flex: 1;
-}
 
 .main-image img {
     width: 100%;
@@ -160,9 +157,9 @@ body {
     display: flex;
     align-items: center;
     gap: 20px;
+    border-bottom: 1px solid #D9D9D9;
     margin-bottom: 15px;
     padding-bottom: 15px;
-    border-bottom: 1px solid #D9D9D9;
 }
 
 .stars {
@@ -198,79 +195,8 @@ body {
 .description {
     font-size: 13px;
     color: #000;
-    line-height: 1.5;
     margin-bottom: 25px;
 }
-
-
-.product-options {
-    margin-bottom: 30px;
-}
-
-.option-group {
-    margin-bottom: 20px;
-}
-
-.option-group label {
-    display: block;
-    color: #9F9F9F;
-    font-size: 14px;
-    margin-bottom: 12px;
-}
-
-.size-options {
-    display: flex;
-    gap: 15px;
-}
-
-.size-btn {
-    width: 30px;
-    height: 30px;
-    border: 1px solid #9F9F9F;
-    background: #F9F1E7;
-    border-radius: 5px;
-    cursor: pointer;
-    font-size: 13px;
-    transition: all 0.3s;
-}
-
-.size-btn:hover,
-.size-btn.active {
-    background: #B88E2F;
-    color: #fff;
-    border-color: #B88E2F;
-}
-
-.color-options {
-    display: flex;
-    gap: 15px;
-}
-
-.color-btn {
-    width: 30px;
-    height: 30px;
-    border: none;
-    border-radius: 50%;
-    cursor: pointer;
-    position: relative;
-    transition: transform 0.3s;
-}
-
-.color-btn:hover {
-    transform: scale(1.1);
-}
-
-.color-btn.active::after {
-    content: '';
-    position: absolute;
-    top: -3px;
-    left: -3px;
-    right: -3px;
-    bottom: -3px;
-    border: 2px solid #B88E2F;
-    border-radius: 50%;
-}
-
 
 .product-actions {
     display: flex;
@@ -386,19 +312,8 @@ body {
     margin-bottom: 35px;
 }
 
-.tab-btn {
-    background: none;
-    border: none;
-    font-size: 24px;
-    color: #9F9F9F;
-    cursor: pointer;
-    padding: 10px 0;
-    transition: color 0.3s;
-}
-
-.tab-btn:hover,
 .tab-btn.active {
-    color: #000;
+    color: #2c2c2c;
 }
 
 .tab-content {
@@ -407,7 +322,6 @@ body {
     text-align: justify;
     color: #9F9F9F;
     font-size: 16px;
-    line-height: 1.8;
 }
 
 .tab-content p {
@@ -426,7 +340,6 @@ body {
     width: 100%;
     border-radius: 10px;
 }
-
 
 .related-products {
     padding: 60px 0;
